@@ -9,21 +9,17 @@ export default function Projects() {
       link: "#"
     },
     {
-      title: "MERN Stack App",
-      desc: "Full stack app built using MongoDB, Express, React, Node.js.",
-      link: "#"
+      title: "Ticket booking App",
+      desc: "Full stack app built using Python.",
+      link: "https://train-booking-system-u55e.onrender.com"
     },
     {
-      title: "Weather App",
-      desc: "Live weather search app using API integration.",
+      title: "Payslip Generator App",
+      desc: "Single and multiple payslip Generator and senting mail automatically",
       link: "#"
     },
-    {
-      title: "Todo App",
-      desc: "Simple task manager created using React hooks.",
-      link: "#"
-    }
-  ];
+  
+    ];
 
   return (
     <section id="projects" className="py-16 px-6 bg-gray-950 text-white">
